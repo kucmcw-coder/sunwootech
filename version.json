@@ -1,18 +1,12 @@
 {
-  "latestVersion": "1.1.105",
+  "latestVersion": "1.1.107",
   "forceUpdate": false,
-  "minSupportedVersion": "1.1.104",
+  "minSupportedVersion": "1.1.106",
   "releaseNotes": [
     "[✨ 이번 업데이트]",
-    "🗺️ 면적측정: 위 두 줄을 한 줄로, 「지도 크게」 버튼",
-    "🧭 버튼 배치 정리(초기화·자동 그리기·실행 취소 앞으로)",
-    "🌾 자동 그리기에 팜맵(농지가 아니면 지번)·필지 요약 카드",
-    "🥕 당근·배추·무 피해율·보험금 전산 일치",
-    "📄 배추·무·당근 등 수확량조사서 추가",
-    "📱 폴드 등 넓은·좁은 화면 배치 개선",
-    "🔍 검색 목록 넓게, ⋯ 메뉴는 지도를 누르면 닫힘",
+    "🗺️ 면적측정 맨 위 앱 이름 다시 늘 표시 (지도 크게일 때만 숨김)",
     "🖼️ 기타 안정성 개선"
   ],
-  "releaseDev": "지도를 더 넓게, 버튼은 자주 쓰는 것부터 보이도록 정리했습니다.",
+  "releaseDev": "앱 이름은 늘 보이도록 다시 다듬었습니다.",
   "updateUrl": "https://play.google.com/store/apps/details?id=com.sunwootech.smartadjust"
 }
