@@ -1,35 +1,47 @@
 {
-  "latestVersion": "1.1.107",
+  "latestVersion": "1.1.109",
   "forceUpdate": false,
-  "minSupportedVersion": "1.1.106",
-  "rewardedTrial": false,
+  "minSupportedVersion": "1.1.108",
+  "rewardedTrial": true,
   "releaseNotes": [
     "[✨ 이번 업데이트]",
-    "🗺️ 맨 위 앱 이름 다시 늘 표시 (지도 크게일 때만 숨김)",
-    "📢 Lite 화면 아래 광고 표시 (Pro는 광고 없음)",
+    "✨ 자동 그리기 버튼을 오른쪽(↺ 위)으로",
+    "🎁 광고 보고 30분 Pro 체험 (하루 2번까지)",
+    "🔄 앱 안에서 바로 업데이트",
+    "📋 업데이트 후 바뀐 내용 안내",
+    "🗺️ 네이버 지적도 시작 시 깜빡임 수정",
     "🖼️ 기타 안정성 개선"
   ],
-  "releaseDev": "무료(Lite) 버전 운영을 위해 하단 광고를 붙였습니다.",
+  "releaseDev": "작은 깜빡임도 거슬리지 않도록 다듬었습니다.",
   "releaseNotes_en": [
     "[✨ What's new]",
-    "🗺️ App name always shown at the top again (hidden only in Big map)",
-    "📢 Lite shows a banner ad at the bottom (Pro is ad-free)",
+    "✨ Auto parcel button moved to the right (above ↺)",
+    "🎁 Watch an ad for a 30-min Pro trial (twice a day)",
+    "🔄 Update right inside the app",
+    "📋 See what changed after each update",
+    "🗺️ Fixed a brief flicker when starting on Naver Cadastral",
     "🖼️ Other stability improvements"
   ],
-  "releaseDev_en": "A small banner ad keeps the free (Lite) version going.",
+  "releaseDev_en": "Small polish for a smoother start.",
   "releaseNotes_es": [
     "[✨ Novedades]",
-    "🗺️ El nombre de la app vuelve a verse arriba (solo se oculta en Mapa grande)",
-    "📢 Lite muestra un anuncio abajo (Pro sin anuncios)",
+    "✨ El botón Autodibujo pasa a la derecha (sobre ↺)",
+    "🎁 Mira un anuncio y prueba Pro 30 min (2 veces al día)",
+    "🔄 Actualiza desde la propia app",
+    "📋 Ve los cambios tras cada actualización",
+    "🗺️ Corregido un breve parpadeo al iniciar con Naver Catastro",
     "🖼️ Otras mejoras de estabilidad"
   ],
-  "releaseDev_es": "Un pequeño anuncio mantiene la versión gratuita (Lite).",
+  "releaseDev_es": "Pequeños ajustes para un inicio más fluido.",
   "releaseNotes_pt": [
     "[✨ Novidades]",
-    "🗺️ O nome do app volta a aparecer no topo (oculto só no Mapa grande)",
-    "📢 Lite mostra um anúncio embaixo (Pro sem anúncios)",
+    "✨ Botão Desenho automático vai para a direita (acima de ↺)",
+    "🎁 Veja um anúncio e teste o Pro por 30 min (2 vezes por dia)",
+    "🔄 Atualize dentro do próprio app",
+    "📋 Veja as novidades após cada atualização",
+    "🗺️ Corrigida uma breve oscilação ao iniciar no Naver Cadastro",
     "🖼️ Outras melhorias de estabilidade"
   ],
-  "releaseDev_pt": "Um pequeno anúncio mantém a versão gratuita (Lite).",
+  "releaseDev_pt": "Pequenos ajustes para um início mais suave.",
   "updateUrl": "https://play.google.com/store/apps/details?id=com.sunwootech.smartarea"
 }

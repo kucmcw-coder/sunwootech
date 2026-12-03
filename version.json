@@ -1,12 +1,14 @@
 {
-  "latestVersion": "1.1.107",
+  "latestVersion": "1.1.109",
   "forceUpdate": false,
-  "minSupportedVersion": "1.1.106",
+  "minSupportedVersion": "1.1.108",
   "releaseNotes": [
     "[✨ 이번 업데이트]",
-    "🗺️ 면적측정 맨 위 앱 이름 다시 늘 표시 (지도 크게일 때만 숨김)",
+    "🔄 앱 안에서 바로 업데이트 (뒤에서 내려받고 다시 시작해서 설치)",
+    "📋 업데이트 후 바뀐 내용 안내",
+    "🗺️ 네이버 지적도 시작 시 깜빡임 수정",
     "🖼️ 기타 안정성 개선"
   ],
-  "releaseDev": "앱 이름은 늘 보이도록 다시 다듬었습니다.",
+  "releaseDev": "작은 깜빡임도 거슬리지 않도록 다듬었습니다.",
   "updateUrl": "https://play.google.com/store/apps/details?id=com.sunwootech.smartadjust"
 }
