@@ -1,14 +1,18 @@
 {
-  "latestVersion": "1.1.109",
+  "latestVersion": "1.1.110",
   "forceUpdate": false,
-  "minSupportedVersion": "1.1.108",
+  "minSupportedVersion": "1.1.109",
   "releaseNotes": [
     "[✨ 이번 업데이트]",
-    "🔄 앱 안에서 바로 업데이트 (뒤에서 내려받고 다시 시작해서 설치)",
-    "📋 업데이트 후 바뀐 내용 안내",
-    "🗺️ 네이버 지적도 시작 시 깜빡임 수정",
+    "🌐 힌디어(हिन्दी) 추가 (평가계산은 한국어 그대로)",
+    "🎓 사용법 둘러보기 새로 (설정/도움에서 다시 보기)",
+    "✨ 자동 그리기(Pro)를 🛠️ 도구 메뉴 안으로(측정 이력 아래)",
+    "📐 면적 단위 추가: 亩·rai·guntha·cent",
+    "🔢 정상면적·표준수확량 칸 천단위 콤마",
+    "🥕 무·당근 피해율 0% 미만일 때 계산값(−%) 함께 표시",
+    "🥬 무 표본구간 정상·결주·기근·열근 개수 칸 (표본수 자동 합계)",
     "🖼️ 기타 안정성 개선"
   ],
-  "releaseDev": "작은 깜빡임도 거슬리지 않도록 다듬었습니다.",
+  "releaseDev": "처음 쓰는 분도 헤매지 않도록 안내를 다시 다듬었습니다.",
   "updateUrl": "https://play.google.com/store/apps/details?id=com.sunwootech.smartadjust"
 }
